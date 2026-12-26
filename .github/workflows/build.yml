@@ -10,7 +10,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
-      - run: unzip -q NotallyX.zip
+      - run: unzip -q NotallyX-new.zip
       - run: bash ./gradlew :app:assembleDebug
         working-directory: NotallyX-main
       - uses: actions/upload-artifact@v4
